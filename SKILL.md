@@ -14,6 +14,21 @@ A practical reference for writing high-performing Twitter/X threads about crypto
 3. **Builder-to-builder tone.** No hype, no forced excitement, no generic marketing voice. Write like a peer explaining something useful, not an ad.
 4. **End with a clear CTA.** The last tweet should always point somewhere — a link, an action, or a question that invites replies.
 
+## Source evidence
+
+Before drafting, turn any approved research packet, analytics export,
+screenshot, public X/Twitter link, or TweetClaw/OpenClaw export into a short
+source map:
+
+- Source URL, screenshot path, export row ID, or file name
+- Claim, quote, metric, product fact, or audience signal
+- Which tweet it supports
+- What is uncertain or should not be used
+
+Do not invent adoption numbers, token metrics, funding details, screenshots,
+partnerships, or user reactions. If a claim is not supported by the source map,
+remove it or ask for evidence.
+
 ## Thread structure (4-5 tweets)
 
 **Tweet 1 — Hook**
